@@ -100,6 +100,7 @@ I'm a Computer Engineer and Full-Stack Developer specializing in **.NET 10** and
 ### Connect with Me
 
 - **GitHub:** [github.com/mostafasobhy74-hub](https://github.com/mostafasobhy74-hub)
+- **LinkedIn:** [https://www.linkedin.com/in/mostafa-abozaid-56b42634a/](https://www.linkedin.com/in/mostafa-abozaid-56b42634a/)
 - **Email:** [mostafasobhy74@gmail.com](mailto:mostafasobhy74@gmail.com)
 - **Phone / WhatsApp:** +20 114 866 0074
 - **Availability:** Open to freelance projects and full-stack software engineering roles (.NET / Angular).
